@@ -116,8 +116,8 @@ def generate_username():
 
 def generate_email():
     """Генерирует email с добавлением случайной строки после +"""
-    base_email = "mailer12m"
-    domain = "@bk.ru"
+    base_email = "" # your username!!!
+    domain = "" # your domain!!!
     # Генерируем случайную строку напрямую
     random_part = ''.join(random.choices(string.ascii_letters + string.digits, k=6))
     return f"{base_email}+{random_part}{domain}"
@@ -344,3 +344,4 @@ if __name__ == "__main__":
         run_registration_cycle(num_accounts)
     else:
         register_account()
+
